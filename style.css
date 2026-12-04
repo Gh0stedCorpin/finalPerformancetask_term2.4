@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 20px 5%;
+  gap: 30px;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  border-right: 1px solid #444;
+  padding-right: 25px;
+}
+
+.logo span {
+  color: #b80c09;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 18px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+nav a.active, nav a:hover {
+  background: #b80c09;
+}
+
+.icons {
+  margin-left: auto;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.hero {
+  position: relative;
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.text {
+  text-align: center;
+  z-index: 2;
+}
+
+.text h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 4.5rem;
+  line-height: 0.9;
+  margin-bottom: 25px;
+}
+
+.text small {
+  font-size: 3rem;
+}
+
+.btn {
+  background: #b80c09;
+  color: #fff;
+  border: none;
+  padding: 10px 32px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 1.5px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e0110d;
+}
+
+.btn.small {
+  padding: 6px 20px;
+  font-size: 0.95rem;
+  margin-top: 12px;
+}
+
+.pizza {
+  position: absolute;
+  right: -180px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 620px;
+  height: 620px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: -15px 0 40px rgba(0, 0, 0, 0.9);
+  z-index: 1;
+}
+
+.banner {
+  background: #b80c09;
+  padding: 15px 10%;
+  position: relative;
+  z-index: 2;
+}
+
+.banner p {
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.7);
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.box {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.alt {
+  background: #121212;
+}
+
+.box h2 {
+  font-size: 2.2rem;
+  color: #b80c09;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #161616;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+}
+
+.card span {
+  display: block;
+  margin-top: 12px;
+  color: #b80c09;
+  font-size: 1.3rem;
+}
+
+.cart {
+  margin-top: 30px;
+  padding: 15px;
+  background: #161616;
+  border-radius: 12px;
+  border: 1px solid #b80c09;
+  display: inline-block;
+  min-width: 260px;
+}
+
+.cart p {
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.cart b {
+  color: #b80c09;
+}
+
+form {
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, textarea {
+  padding: 12px;
+  background: #161616;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 8px;
+  font-family: sans-serif;
+}
+
+#msg {
+  margin-top: 12px;
+  color: #4caf50;
+}
+
+@media (max-width: 768px) {
+  .pizza {
+    width: 350px;
+    height: 350px;
+    right: -120px;
+    opacity: 0.4;
+  }
+  .text h1 {
+    font-size: 3.2rem;
+  }
+}
